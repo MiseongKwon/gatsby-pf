@@ -1,10 +1,10 @@
 module.exports = {
-  email: 'brittany.chiang@gmail.com',
+  email: 'miseongk9@gmail.com',
 
   socialMedia: [
     {
       name: 'GitHub',
-      url: 'https://github.com/bchiang7',
+      url: 'https://github.com/MiseongKwon',
     },
     {
       name: 'Instagram',
@@ -30,12 +30,12 @@ module.exports = {
       url: '/#about',
     },
     {
-      name: 'Experience',
-      url: '/#jobs',
+      name: 'Projects',
+      url: '/#projects',
     },
     {
-      name: 'Work',
-      url: '/#projects',
+      name: 'Playground',
+      url: '/playground',
     },
     {
       name: 'Contact',
