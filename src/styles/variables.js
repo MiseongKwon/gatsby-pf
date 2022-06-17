@@ -7,17 +7,17 @@ const variables = css`
     --light-navy: #112240;
     --lightest-navy: #233554;
     --navy-shadow: rgba(2, 12, 27, 0.7);
-    --dark-slate: #495670;
+    --dark-slate: #131f45;
     --slate: #8892b0;
     --light-slate: #a8b2d1;
     --lightest-slate: #ccd6f6;
     --white: #e6f1ff;
-    --purple: #64ffda;
-    --purple-tint: rgba(100, 255, 218, 0.1);
+    --purple: #cb63ff;
+    --purple-tint: rgba(227, 99, 255, 0.1);
     --pink: #f57dff;
     --blue: #57cbff;
 
-    --font-sans: 'Calibre', 'Inter', 'San Francisco', -apple-system, system-ui, sans-serif;
+    --font-sans: 'Roboto', 'Calibre', 'Inter', 'San Francisco', -apple-system, system-ui, sans-serif;
     --font-mono: 'Epilogue', 'Fira Sans', 'Fira Mono', 'Roboto Mono', monospace;
 
     --fz-xxs: 12px;
@@ -29,7 +29,8 @@ const variables = css`
     --fz-xxl: 22px;
     --fz-heading: 32px;
 
-    --border-radius: 4px;
+    --border-radius: 0px;
+    --button-radius: 35px;
     --nav-height: 100px;
     --nav-scroll-height: 70px;
 

@@ -37,7 +37,7 @@ const mixins = {
 
   flexBetween: css`
     display: flex;
-    justify-content: end;
+    justify-content: space-between;
     align-items: center;
   `,
 

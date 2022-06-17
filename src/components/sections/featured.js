@@ -236,7 +236,7 @@ const StyledProject = styled.li`
 
     .cta {
       ${({ theme }) => theme.mixins.smallButton};
-      margin: 10px;
+      margin: 5px;
     }
   }
 
@@ -347,7 +347,7 @@ const Featured = () => {
 
   return (
     <section id="projects">
-      <h2 ref={revealTitle}>Some Things I’ve Built</h2>
+      <h2 ref={revealTitle}>Featured Project</h2>
 
       <StyledProjectsGrid>
         {featuredProjects &&
@@ -360,7 +360,7 @@ const Featured = () => {
               <StyledProject key={i} ref={el => (revealProjects.current[i] = el)}>
                 <div className="project-content">
                   <div>
-                    <p className="project-overline">Featured Project</p>
+                    <p className="project-overline">Featured</p>
 
                     <h3 className="project-title">
                       <a href={external}>{title}</a>

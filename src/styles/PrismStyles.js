@@ -1,15 +1,15 @@
 import { css } from 'styled-components';
 
 const prismColors = {
-  bg: `#112340`,
+  bg: `#111932`,
   lineHighlight: `#1d2d50`,
-  blue: `#5ccfe6`,
+  blue: `#a1b1e5`,
   purple: `#c3a6ff`,
   green: `#bae67e`,
-  yellow: `#ffd580`,
-  orange: `#ffae57`,
+  yellow: `#f2f53d`,
+  orange: `#f9ac87`,
   red: `#ef6b73`,
-  grey: `#a2aabc`,
+  grey: `#9fa6c1`,
   comment: `#8695b799`,
 };
 

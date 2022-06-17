@@ -64,7 +64,7 @@ const About = () => {
 
   const one = <h1>Hi!</h1>;
   const two = <h2 className="big-heading">I'm Miseong,</h2>;
-  const three = <h3 className="big-heading">Full Stack Web Developer.</h3>;
+  const three = <h3>I develop and improve the full stack environment of web or software.</h3>;
   const four = (
     <>
       <p>

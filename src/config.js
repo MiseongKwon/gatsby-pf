@@ -44,7 +44,7 @@ module.exports = {
   ],
 
   colors: {
-    purple: '#ce6bff',
+    purple: '#d175ff',
     navy: '#131f45',
     darkNavy: '#111932',
   },
