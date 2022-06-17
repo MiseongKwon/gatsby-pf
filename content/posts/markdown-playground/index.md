@@ -96,16 +96,16 @@ This is a paragraph.
 @import 'compass/reset';
 
 // variables
-$colorGreen: #008000;
-$colorGreenDark: darken($colorGreen, 10);
+$colorPurple: #d14dee;
+$colorPurpleDark: darken($colorPurple, 10);
 
 @mixin container {
   max-width: 980px;
 }
 
 // mixins with parameters
-@mixin button($color: green) {
-  @if ($color == green) {
+@mixin button($color: purple) {
+  @if ($color == purple) {
     background-color: #008000;
   } @else if ($color == red) {
     background-color: #b22222;
@@ -151,9 +151,9 @@ ul {
 }
 
 a {
-  color: $colorGreen;
+  color: $colorPurple;
   &:hover {
-    color: $colorGreenDark;
+    color: $colorPurpleDark;
   }
   &:visited {
     color: #c458cb;
