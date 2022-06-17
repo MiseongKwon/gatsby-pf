@@ -26,19 +26,19 @@ module.exports = {
 
   navLinks: [
     {
-      name: 'About',
+      name: 'ABOUT',
       url: '/#about',
     },
     {
-      name: 'Projects',
+      name: 'PROJECTS',
       url: '/#projects',
     },
     {
-      name: 'Playground',
+      name: 'PLAYGROUND',
       url: '/playground',
     },
     {
-      name: 'Contact',
+      name: 'CONTACT',
       url: '/#contact',
     },
   ],

@@ -14,15 +14,15 @@ import CalibreMediumItalicWoff2 from '@fonts/Calibre/Calibre-MediumItalic.woff2'
 import CalibreSemiboldItalicWoff from '@fonts/Calibre/Calibre-SemiboldItalic.woff';
 import CalibreSemiboldItalicWoff2 from '@fonts/Calibre/Calibre-SemiboldItalic.woff2';
 
-import SFMonoRegularWoff from '@fonts/SFMono/SFMono-Regular.woff';
-import SFMonoRegularWoff2 from '@fonts/SFMono/SFMono-Regular.woff2';
-import SFMonoSemiboldWoff from '@fonts/SFMono/SFMono-Semibold.woff';
-import SFMonoSemiboldWoff2 from '@fonts/SFMono/SFMono-Semibold.woff2';
+import EpilogueRegular from '@fonts/Epilogue/Epilogue-Regular.ttf';
+// import EpilogueRegularWoff2 from '@fonts/Epilogue/Epilogue-Regular.woff2';
+import EpilogueSemiBold from '@fonts/Epilogue/Epilogue-SemiBold.ttf';
+// import EpilogueBoldWoff2 from '@fonts/Epilogue/Epilogue-Bold.woff2';
 
-import SFMonoRegularItalicWoff from '@fonts/SFMono/SFMono-RegularItalic.woff';
-import SFMonoRegularItalicWoff2 from '@fonts/SFMono/SFMono-RegularItalic.woff2';
-import SFMonoSemiboldItalicWoff from '@fonts/SFMono/SFMono-SemiboldItalic.woff';
-import SFMonoSemiboldItalicWoff2 from '@fonts/SFMono/SFMono-SemiboldItalic.woff2';
+// import EpilogueRegularItalicWoff from '@fonts/Epilogue/Epilogue-RegularItalic.woff';
+// import EpilogueRegularItalicWoff2 from '@fonts/Epilogue/Epilogue-RegularItalic.woff2';
+// import EpilogueBoldItalicWoff from '@fonts/Epilogue/Epilogue-BoldItalic.woff';
+// import EpilogueBoldItalicWoff2 from '@fonts/Epilogue/Epilogue-BoldItalic.woff2';
 
 const calibreNormalWeights = {
   400: [CalibreRegularWoff, CalibreRegularWoff2],
@@ -36,15 +36,15 @@ const calibreItalicWeights = {
   600: [CalibreSemiboldItalicWoff, CalibreSemiboldItalicWoff2],
 };
 
-const sfMonoNormalWeights = {
-  400: [SFMonoRegularWoff, SFMonoRegularWoff2],
-  600: [SFMonoSemiboldWoff, SFMonoSemiboldWoff2],
+const epilogueNormalWeights = {
+  400: [EpilogueRegular, EpilogueRegular],
+  600: [EpilogueSemiBold, EpilogueSemiBold],
 };
 
-const sfMonoItalicWeights = {
-  400: [SFMonoRegularItalicWoff, SFMonoRegularItalicWoff2],
-  600: [SFMonoSemiboldItalicWoff, SFMonoSemiboldItalicWoff2],
-};
+// const epilogueItalicWeights = {
+//   400: [EpilogueRegularItalicWoff, EpilogueRegularItalicWoff2],
+//   600: [EpilogueBoldItalicWoff, EpilogueBoldItalicWoff2],
+// };
 
 const calibre = {
   name: 'Calibre',
@@ -52,24 +52,23 @@ const calibre = {
   italic: calibreItalicWeights,
 };
 
-const sfMono = {
-  name: 'SF Mono',
-  normal: sfMonoNormalWeights,
-  italic: sfMonoItalicWeights,
+const epilogue = {
+  name: 'Epilogue',
+  normal: epilogueNormalWeights,
+  // italic: epilogueItalicWeights,
 };
 
 const createFontFaces = (family, style = 'normal') => {
   let styles = '';
 
   for (const [weight, formats] of Object.entries(family[style])) {
-    const woff = formats[0];
-    const woff2 = formats[1];
+    const ttf = formats[0];
+    // const woff2 = formats[1];
 
     styles += `
       @font-face {
         font-family: '${family.name}';
-        src: url(${woff2}) format('woff2'),
-            url(${woff}) format('woff');
+        src: url(${ttf}) format('ttf');
         font-weight: ${weight};
         font-style: ${style};
         font-display: auto;
@@ -83,11 +82,11 @@ const createFontFaces = (family, style = 'normal') => {
 const calibreNormal = createFontFaces(calibre);
 const calibreItalic = createFontFaces(calibre, 'italic');
 
-const sfMonoNormal = createFontFaces(sfMono);
-const sfMonoItalic = createFontFaces(sfMono, 'italic');
+const epilogueNormal = createFontFaces(epilogue);
+// const epilogueItalic = createFontFaces(epilogue, 'italic');
 
 const Fonts = css`
-  ${calibreNormal + calibreItalic + sfMonoNormal + sfMonoItalic}
+  ${calibreNormal + calibreItalic + epilogueNormal}
 `;
 
 export default Fonts;
