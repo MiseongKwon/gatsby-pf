@@ -4,20 +4,24 @@ const button = css`
   color: var(--purple);
   background-color: transparent;
   border: 1px solid var(--purple);
-  border-radius: var(--border-radius);
+  border-radius: var(--button-radius);
   font-size: var(--fz-xs);
   font-family: var(--font-mono);
   line-height: 1;
   text-decoration: none;
   cursor: pointer;
-  transition: var(--transition);
-  padding: 1.25rem 1.75rem;
+  // transition: var(--transition);
+  -webkit-transition: -webkit-box-shadow 0.2s ease-in-out;
+  transition: box-shadow 0.2s ease-in-out, -webkit-box-shadow 0.2s ease-in-out;
+  padding: 1.25rem 2.75rem;
 
   &:hover,
   &:focus,
   &:active {
     background-color: var(--purple-tint);
     outline: none;
+    box-shadow: 0 0 0 2px;
+    -webkit-box-shadow: 0 0 0 2px;
   }
   &:after {
     display: none !important;
@@ -33,7 +37,7 @@ const mixins = {
 
   flexBetween: css`
     display: flex;
-    justify-content: space-between;
+    justify-content: end;
     align-items: center;
   `,
 
@@ -86,24 +90,27 @@ const mixins = {
   `,
 
   button,
-
   smallButton: css`
     color: var(--purple);
     background-color: transparent;
     border: 1px solid var(--purple);
-    border-radius: var(--border-radius);
-    padding: 0.75rem 1rem;
+    border-radius: var(--button-radius);
+    padding: 0.4rem 0.75rem;
     font-size: var(--fz-xs);
     font-family: var(--font-mono);
     line-height: 1;
     text-decoration: none;
     cursor: pointer;
-    transition: var(--transition);
+    // transition: var(--transition);
+    -webkit-transition: -webkit-box-shadow 0.2s ease-in-out;
+    transition: box-shadow 0.2s ease-in-out, -webkit-box-shadow 0.2s ease-in-out;
     &:hover,
     &:focus,
     &:active {
-      background-color: var(--purple-tint);
+      // background-color: var(--purple-tint);
       outline: none;
+      box-shadow: 0 0 0 2px;
+      -webkit-box-shadow: 0 0 0 2px;
     }
     &:after {
       display: none !important;
@@ -114,19 +121,23 @@ const mixins = {
     color: var(--purple);
     background-color: transparent;
     border: 1px solid var(--purple);
-    border-radius: var(--border-radius);
-    padding: 1.25rem 1.75rem;
+    border-radius: var(--button-radius);
+    padding: 1.25rem 2.75rem;
     font-size: var(--fz-sm);
     font-family: var(--font-mono);
     line-height: 1;
     text-decoration: none;
     cursor: pointer;
-    transition: var(--transition);
+    // transition: var(--transition);
+    -webkit-transition: -webkit-box-shadow 0.2s ease-in-out;
+    transition: box-shadow 0.2s ease-in-out, -webkit-box-shadow 0.2s ease-in-out;
     &:hover,
     &:focus,
     &:active {
-      background-color: var(--purple-tint);
+      // background-color: var(--purple-tint);
       outline: none;
+      -webkit-box-shadow: 0 0 0 2px;
+      box-shadow: 0 0 0 2px;
     }
     &:after {
       display: none !important;
