@@ -164,6 +164,104 @@ const StyledProject = styled.li`
   }
 `;
 
+const StyledTabList = styled.div`
+  display: flex;
+  align-items: flex-end;
+  flex-grow: 1;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 20px 0 0 0;
+  list-style: none;
+
+  li {
+    font-family: var(--font-mono);
+    font-size: var(--fz-xxs);
+    line-height: 1.75;
+
+    &:not(:last-of-type) {
+      margin-right: 15px;
+    }
+  }
+
+  // position: relative;
+  // z-index: 3;
+  // display: flex;
+  // overflow-y: visible;
+  // width: calc(70%);
+  // padding: 0;
+  // margin: 0;
+  // list-style: none;
+
+  // @media (max-width: 600px) {
+  //   display: flex;
+  //   overflow-y: visible;
+  //   width: calc(70%);
+  //   padding-left: 20px;
+  //   margin-left: -20px;
+  //   margin-bottom: 10px;
+  // }
+  // @media (max-width: 480px) {
+  //   width: calc(100% + 5px);
+  //   padding-left: 10px;
+  //   margin-left: -15px;
+  // }
+
+  // li {
+  //   &:first-of-type {
+  //     @media (max-width: 600px) {
+  //       margin-left: 50px;
+  //     }
+  //     @media (max-width: 480px) {
+  //       margin-left: 25px;
+  //     }
+  //   }
+  //   &:last-of-type {
+  //     @media (max-width: 600px) {
+  //       padding-right: 50px;
+  //     }
+  //     @media (max-width: 480px) {
+  //       padding-right: 25px;
+  //     }
+  //   }
+  // }
+`;
+
+const StyledTab = styled.li`
+  ${({ theme }) => theme.mixins.link};
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: var(--tab-height);
+  padding: 0 15px;
+  margin: 3px;
+  border-bottom: 2px solid var(--lightest-navy);
+  // background-color: transparent;
+  background-color: var(--light-navy);
+  color: ${({ isActive }) => (isActive ? 'var(--purple)' : 'var(--slate)')};
+  font-family: var(--font-mono);
+  font-size: var(--fz-xs);
+  text-align: center;
+  white-space: nowrap;
+
+  @media (max-width: 768px) {
+    padding: 0 15px 2px;
+  }
+  @media (max-width: 600px) {
+    ${({ theme }) => theme.mixins.flexCenter};
+    min-width: 120px;
+    padding: 0 15px;
+    // border-left: 0;
+    // border-bottom: 2px solid var(--lightest-navy);
+    // text-align: center;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: var(--light-navy);
+    border-bottom: 2px solid var(--purple);
+  }
+`;
+
 const Projects = () => {
   const data = useStaticQuery(graphql`
     query {
@@ -190,6 +288,9 @@ const Projects = () => {
   `);
 
   const [showMore, setShowMore] = useState(false);
+  const [activeTab, setActiveTab] = useState('All');
+  // const [tabFocus, setTabFocus] = useState(null);
+  // const tabs = useRef([]);
   const revealTitle = useRef(null);
   const revealArchiveLink = useRef(null);
   const revealProjects = useRef([]);
@@ -209,6 +310,29 @@ const Projects = () => {
   const projects = data.projects.edges.filter(({ node }) => node);
   const firstSix = projects.slice(0, GRID_LIMIT);
   const projectsToShow = showMore ? projects : firstSix;
+
+  const [nodeData, setNodeData] = useState(projectsToShow);
+
+  const filterResult = catItem => {
+    const result = data.projects.edges.filter(curItem => curItem.node.frontmatter.tech.includes(catItem));
+    setActiveTab(catItem);
+    setNodeData(result);
+  };
+
+  // creat new tech categories without duplicates
+  const techCategories = projects.reduce(
+    (acc, cur) => {
+      const tech = cur.node.frontmatter.tech;
+      tech.forEach(item => {
+        if (!acc.includes(item)) {
+          acc.push(item);
+        }
+      });
+
+      return acc;
+    },
+    ['All'],
+  );
 
   const projectInner = node => {
     const { frontmatter, html } = node;
@@ -263,31 +387,60 @@ const Projects = () => {
   return (
     <StyledProjectsSection>
       <h2 ref={revealTitle}>Project Archive</h2>
-
       <Link className="inline-link archive-link" to="/archive" ref={revealArchiveLink}>
-        View More
+        View All Project
       </Link>
 
+      <StyledTabList role="tablist" aria-label="Project tabs">
+        {techCategories &&
+          techCategories.map((catItem, i) => (
+            <StyledTab
+              key={i}
+              title={catItem}
+              isActive={activeTab === catItem}
+              onClick={() => {
+                if (!(catItem === 'All')) {
+                  filterResult(catItem);
+                } else {
+                  setActiveTab(catItem);
+                  setNodeData(projectsToShow);
+                }
+              }}
+              // ref={el => (tabs.current[i] = el)}
+              id={`tab-${catItem}`}
+              role="tab"
+              tabIndex={activeTab === catItem ? '0' : '-1'}
+              aria-selected={activeTab === catItem ? true : false}
+              aria-controls={`panel-${catItem}`}>
+              <span>{catItem}</span>
+            </StyledTab>
+          ))}
+      </StyledTabList>
       <ul className="projects-grid">
         {prefersReducedMotion ? (
           <>
-            {projectsToShow &&
-              projectsToShow.map(({ node }, i) => (
+            {nodeData &&
+              nodeData.map(({ node }, i) => (
                 <StyledProject key={i}>{projectInner(node)}</StyledProject>
               ))}
           </>
         ) : (
           <TransitionGroup component={null}>
-            {projectsToShow &&
-              projectsToShow.map(({ node }, i) => (
+            {nodeData &&
+              nodeData.map(({ node }, i) => (
                 <CSSTransition
                   key={i}
+                  in={node.frontmatter.tech.includes(activeTab)}
                   classNames="fadeup"
                   timeout={i >= GRID_LIMIT ? (i - GRID_LIMIT) * 300 : 300}
                   exit={false}>
                   <StyledProject
                     key={i}
                     ref={el => (revealProjects.current[i] = el)}
+                    id={`panel-${i}`}
+                    role="tabpanel"
+                    // tabIndex={activeTabId === i ? '0' : '-1'}
+                    aria-labelledby={`tab-${activeTab}`}
                     style={{
                       transitionDelay: `${i >= GRID_LIMIT ? (i - GRID_LIMIT) * 100 : 0}ms`,
                     }}>
@@ -299,9 +452,11 @@ const Projects = () => {
         )}
       </ul>
 
-      <button className="more-button" onClick={() => setShowMore(!showMore)}>
-        Show {showMore ? 'Less' : 'More'}
-      </button>
+      {activeTab === 'All' && (
+        <button className="more-button" onClick={() => setShowMore(!showMore)}>
+          Show {showMore ? 'Less' : 'More'}
+        </button>
+      )}
     </StyledProjectsSection>
   );
 };

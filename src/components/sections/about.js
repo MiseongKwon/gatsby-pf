@@ -71,7 +71,7 @@ const About = () => {
         I really feel a sense of accomplishment and pleasure whenever I see a result that works well
         and gives users joy. I enjoy constantly developing myself and my surroundings through
         learning and problem solving.{' '}
-        <a href="/playground" rel="noreferrer">
+        <a href="/learning-log" rel="noreferrer">
           Learning log
         </a>
         .

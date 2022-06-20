@@ -129,7 +129,7 @@ const StyledTableContainer = styled.div`
   }
 `;
 
-const PlaygroundPage = ({ location, data }) => {
+const LearninglogPage = ({ location, data }) => {
   const projects = data.allMarkdownRemark.edges;
   const revealTitle = useRef(null);
   const revealTable = useRef(null);
@@ -148,11 +148,11 @@ const PlaygroundPage = ({ location, data }) => {
 
   return (
     <Layout location={location}>
-      <Helmet title="Playground" />
+      <Helmet title="Learninglog" />
 
       <main>
         <header ref={revealTitle}>
-          <h1 className="big-heading">Playground</h1>
+          <h1 className="big-heading">Learning Log</h1>
           <p className="subtitle">A big list of things I’ve worked on</p>
         </header>
 
@@ -235,12 +235,12 @@ const PlaygroundPage = ({ location, data }) => {
     </Layout>
   );
 };
-PlaygroundPage.propTypes = {
+LearninglogPage.propTypes = {
   location: PropTypes.object.isRequired,
   data: PropTypes.object.isRequired,
 };
 
-export default PlaygroundPage;
+export default LearninglogPage;
 
 export const pageQuery = graphql`
   {

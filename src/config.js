@@ -34,8 +34,8 @@ module.exports = {
       url: '/#projects',
     },
     {
-      name: 'PLAYGROUND',
-      url: '/playground',
+      name: 'LEARNING LOG',
+      url: '/learning-log',
     },
     {
       name: 'CONTACT',
