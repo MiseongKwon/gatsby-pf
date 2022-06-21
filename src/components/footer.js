@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import PropTypes from 'prop-types';
+import React from 'react';
+// import PropTypes from 'prop-types';
 import styled from 'styled-components';
 import { Icon } from '@components/icons';
 import { socialMedia } from '@config';
@@ -13,28 +13,39 @@ const StyledFooter = styled.footer`
   text-align: center;
 `;
 
-const StyledSocialLinks = styled.div`
-  display: none;
+const StyledSocialList = styled.ul`
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-  @media (max-width: 768px) {
-    display: block;
-    width: 100%;
-    max-width: 270px;
-    margin: 0 auto 10px;
-    color: var(--light-slate);
-  }
+  // &:after {
+  //   content: '';
+  //   display: block;
+  //   width: 1px;
+  //   height: 90px;
+  //   margin: 0 auto;
+  //   background-color: var(--light-slate);
+  // }
 
-  ul {
-    ${({ theme }) => theme.mixins.flexBetween};
-    padding: 0;
-    margin: 0;
-    list-style: none;
+  li {
+    // &:last-of-type {
+    //   margin-bottom: 20px;
+    // }
 
     a {
-      padding: 10px;
+      padding: 20px;
+
+      &:hover,
+      &:focus {
+        // transform: translateY(-3px);
+      }
+
       svg {
-        width: 20px;
-        height: 20px;
+        width: 24px;
+        height: 24px;
       }
     }
   }
@@ -67,48 +78,46 @@ const StyledCredit = styled.div`
   }
 `;
 
-const Footer = () => {
-  const [githubInfo, setGitHubInfo] = useState({
-    stars: null,
-    forks: null,
-  });
+const Footer = () => 
+// const [githubInfo, setGitHubInfo] = useState({
+//   stars: null,
+//   forks: null,
+// });
 
-  useEffect(() => {
-    if (process.env.NODE_ENV !== 'production') {
-      return;
-    }
-    fetch('https://api.github.com/repos/bchiang7/v4')
-      .then(response => response.json())
-      .then(json => {
-        const { stargazers_count, forks_count } = json;
-        setGitHubInfo({
-          stars: stargazers_count,
-          forks: forks_count,
-        });
-      })
-      .catch(e => console.error(e));
-  }, []);
+// useEffect(() => {
+//   if (process.env.NODE_ENV !== 'production') {
+//     return;
+//   }
+//   fetch('https://api.github.com/repos/bchiang7/v4')
+//     .then(response => response.json())
+//     .then(json => {
+//       const { stargazers_count, forks_count } = json;
+//       setGitHubInfo({
+//         stars: stargazers_count,
+//         forks: forks_count,
+//       });
+//     })
+//     .catch(e => console.error(e));
+// }, []);
 
-  return (
+  (
     <StyledFooter>
-      <StyledSocialLinks>
-        <ul>
-          {socialMedia &&
-            socialMedia.map(({ name, url }, i) => (
-              <li key={i}>
-                <a href={url} aria-label={name}>
-                  <Icon name={name} />
-                </a>
-              </li>
-            ))}
-        </ul>
-      </StyledSocialLinks>
+      <StyledSocialList>
+        {socialMedia &&
+          socialMedia.map(({ url, name }, i) => (
+            <li key={i}>
+              <a href={url} aria-label={name} target="_blank" rel="noreferrer">
+                <Icon name={name} />
+              </a>
+            </li>
+          ))}
+      </StyledSocialList>
 
       <StyledCredit tabindex="-1">
-        <a href="https://github.com/bchiang7/v4">
+        <a href="https://github.com/MiseongKwon/gatsby-pf">
           <div>&copy; {new Date().getFullYear()} Miseong Kwon</div>
 
-          {githubInfo.stars && githubInfo.forks && (
+          {/* {githubInfo.stars && githubInfo.forks && (
             <div className="github-stats">
               <span>
                 <Icon name="Star" />
@@ -119,15 +128,15 @@ const Footer = () => {
                 <span>{githubInfo.forks.toLocaleString()}</span>
               </span>
             </div>
-          )}
+          )} */}
         </a>
       </StyledCredit>
     </StyledFooter>
-  );
-};
+  )
+;
 
-Footer.propTypes = {
-  githubInfo: PropTypes.object,
-};
+// Footer.propTypes = {
+//   githubInfo: PropTypes.object,
+// };
 
 export default Footer;

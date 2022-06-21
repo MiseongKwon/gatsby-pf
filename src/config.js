@@ -7,20 +7,20 @@ module.exports = {
       url: 'https://github.com/MiseongKwon',
     },
     {
-      name: 'Instagram',
-      url: 'https://www.instagram.com/bchiang7',
+      name: 'Linkedin',
+      url: 'https://www.linkedin.com/in/miseong-kwon-b546b926/',
     },
     {
       name: 'Twitter',
-      url: 'https://twitter.com/bchiang7',
-    },
-    {
-      name: 'Linkedin',
-      url: 'https://www.linkedin.com/in/bchiang7',
+      url: 'https://twitter.com/ideascript',
     },
     {
       name: 'Codepen',
-      url: 'https://codepen.io/bchiang7',
+      url: 'https://codepen.io/miseongkwon',
+    },
+    {
+      name: 'Email',
+      url: 'mailto:miseongk9@gmail.com',
     },
   ],
 
