@@ -2,6 +2,7 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import styled from 'styled-components';
 import { Layout, About, Featured, Projects, Contact } from '@components';
+import Testimonial from '../components/sections/testimonial';
 
 const StyledMainContainer = styled.main`
   counter-reset: section;
@@ -15,6 +16,7 @@ const IndexPage = ({ location }) => (
       {/* <Jobs /> */}
       <Featured />
       <Projects />
+      <Testimonial />
       <Contact />
     </StyledMainContainer>
   </Layout>

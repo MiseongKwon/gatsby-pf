@@ -55,17 +55,17 @@ const Contact = () => {
 
   return (
     <StyledContactSection id="contact" ref={revealContainer}>
-      <h2>What’s Next?</h2>
+      <h2>Interested in collaborating?</h2>
 
-      <h2 className="title">Get In Touch</h2>
+      <h2 className="title">Grow Together</h2>
 
       <p>
-        Although I’m not currently looking for any new opportunities, my inbox is always open.
-        Whether you have a question or just want to say hi, I’ll try my best to get back to you!
+        I’m currently looking for new opportunities. I'm always open to discussing a project.
+        Whether you have any questions or feedback, I’ll try my best to answer them!
       </p>
 
       <a className="email-link" href={`mailto:${email}`}>
-        Say Hello
+        Get in Touch
       </a>
     </StyledContactSection>
   );
