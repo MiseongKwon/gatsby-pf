@@ -75,10 +75,10 @@ const StyledTestimonial = styled.li`
   }
 
   .testimonial-description {
-    margin: 10px 0 0px 0px;
+    margin: 30px 0 0px 0px;
     position: relative;
     z-index: 2;
-    padding: 25px;    
+    padding: 5px;    
     color: var(--light-slate);
     font-size: var(--fz-lg);
 

@@ -69,15 +69,14 @@ const About = () => {
     <>
       <p>
         I really feel a sense of accomplishment and pleasure whenever I see a result that works well
-        and gives users joy. I enjoy constantly{' '}
+        and gives users joy. I enjoy constantly
         <a href="/learning-log" rel="noreferrer">
-          {' '}
           developing myself{' '}
         </a>
         &nbsp;and my surroundings through learning and problem solving.
         <a href="/#testimonial" rel="noreferrer">
-          People I've worked with say
-        </a>{' '}
+          People I've worked with say{' '}
+        </a>
         like this about me.
       </p>
     </>
