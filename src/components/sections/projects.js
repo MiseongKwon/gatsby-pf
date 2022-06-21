@@ -309,12 +309,23 @@ const Projects = () => {
   const GRID_LIMIT = 6;
   const projects = data.projects.edges.filter(({ node }) => node);
   const firstSix = projects.slice(0, GRID_LIMIT);
-  const projectsToShow = showMore ? projects : firstSix;
+
+  // const projectsToShow = showMore ? projects : firstSix;
+  let projectsToShow = showMore ? projects : firstSix;
 
   const [nodeData, setNodeData] = useState(projectsToShow);
 
+  const onClickShowMore = () => {
+    setShowMore(!showMore);
+
+    projectsToShow = !showMore ? projects : firstSix;
+    setNodeData(projectsToShow);
+  };
+
   const filterResult = catItem => {
-    const result = data.projects.edges.filter(curItem => curItem.node.frontmatter.tech.includes(catItem));
+    const result = data.projects.edges.filter(curItem =>
+      curItem.node.frontmatter.tech.includes(catItem),
+    );
     setActiveTab(catItem);
     setNodeData(result);
   };
@@ -453,7 +464,7 @@ const Projects = () => {
       </ul>
 
       {activeTab === 'All' && (
-        <button className="more-button" onClick={() => setShowMore(!showMore)}>
+        <button className="more-button" onClick={onClickShowMore}>
           Show {showMore ? 'Less' : 'More'}
         </button>
       )}

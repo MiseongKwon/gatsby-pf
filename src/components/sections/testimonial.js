@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import styled from 'styled-components';
-import { srConfig, email } from '@config';
+import { srConfig } from '@config';
 import sr from '@utils/sr';
 import { usePrefersReducedMotion } from '@hooks';
 
@@ -49,9 +49,9 @@ const Testimonial = () => {
         offer her and I believe that you will be very pleased with her work and unique ideas.&quot;
       </p>
 
-      <a className="email-link" href={`mailto:${email}`}>
+      {/* <a className="email-link" href={`mailto:${email}`}>
         Say Hello
-      </a>
+      </a> */}
     </StyledTestimonialSection>
   );
 };
