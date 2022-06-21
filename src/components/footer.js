@@ -1,7 +1,8 @@
 import React from 'react';
+import { Link } from 'gatsby';
 // import PropTypes from 'prop-types';
 import styled from 'styled-components';
-import { Icon } from '@components/icons';
+import { Icon, IconLogo } from '@components/icons';
 import { socialMedia } from '@config';
 
 const StyledFooter = styled.footer`
@@ -11,6 +12,29 @@ const StyledFooter = styled.footer`
   min-height: 70px;
   padding: 15px;
   text-align: center;
+
+  .logo {
+    ${({ theme }) => theme.mixins.flexCenter};
+
+    a {
+      color: var(--purple);
+      width: 42px;
+      height: 42px;
+
+      &:hover,
+      &:focus {
+        svg {
+          fill: var(--purple-tint);
+        }
+      }
+
+      svg {
+        fill: none;
+        transition: var(--transition);
+        user-select: none;
+      }
+    }
+  }
 `;
 
 const StyledSocialList = styled.ul`
@@ -21,20 +45,7 @@ const StyledSocialList = styled.ul`
   padding: 0;
   list-style: none;
 
-  // &:after {
-  //   content: '';
-  //   display: block;
-  //   width: 1px;
-  //   height: 90px;
-  //   margin: 0 auto;
-  //   background-color: var(--light-slate);
-  // }
-
   li {
-    // &:last-of-type {
-    //   margin-bottom: 20px;
-    // }
-
     a {
       padding: 20px;
 
@@ -78,30 +89,38 @@ const StyledCredit = styled.div`
   }
 `;
 
-const Footer = () => 
-// const [githubInfo, setGitHubInfo] = useState({
-//   stars: null,
-//   forks: null,
-// });
+const Footer = () => {
+  const Logo = (
+    <div className="logo" tabIndex="-1">
+      <Link to="/#about" aria-label="top">
+        <IconLogo />
+      </Link>
+    </div>
+  );
+  // const [githubInfo, setGitHubInfo] = useState({
+  //   stars: null,
+  //   forks: null,
+  // });
 
-// useEffect(() => {
-//   if (process.env.NODE_ENV !== 'production') {
-//     return;
-//   }
-//   fetch('https://api.github.com/repos/bchiang7/v4')
-//     .then(response => response.json())
-//     .then(json => {
-//       const { stargazers_count, forks_count } = json;
-//       setGitHubInfo({
-//         stars: stargazers_count,
-//         forks: forks_count,
-//       });
-//     })
-//     .catch(e => console.error(e));
-// }, []);
+  // useEffect(() => {
+  //   if (process.env.NODE_ENV !== 'production') {
+  //     return;
+  //   }
+  //   fetch('https://api.github.com/repos/bchiang7/v4')
+  //     .then(response => response.json())
+  //     .then(json => {
+  //       const { stargazers_count, forks_count } = json;
+  //       setGitHubInfo({
+  //         stars: stargazers_count,
+  //         forks: forks_count,
+  //       });
+  //     })
+  //     .catch(e => console.error(e));
+  // }, []);
 
-  (
+  return (
     <StyledFooter>
+      {Logo}
       <StyledSocialList>
         {socialMedia &&
           socialMedia.map(({ url, name }, i) => (
@@ -132,8 +151,8 @@ const Footer = () =>
         </a>
       </StyledCredit>
     </StyledFooter>
-  )
-;
+  );
+};
 
 // Footer.propTypes = {
 //   githubInfo: PropTypes.object,
