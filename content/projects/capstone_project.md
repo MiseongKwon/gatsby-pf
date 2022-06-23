@@ -9,7 +9,7 @@ tech:
   - Javascript Libraries
   - Bootstrap
   - HTML/CSS
-  - Github Project
+  - Git
 company: 'NSCC'
 showInProjects: true
 ---
@@ -19,7 +19,7 @@ As a project leader, I was in charge of interactive design, responsive design, c
 
 <!--
 My contributions:
-- GitHub project management set up
+- Git management set up
 - Produced Home/Contact/Quote pages
 - Functionality – Navbar responsive design, Contact, Interactive JS,
 - Deploy to a new host

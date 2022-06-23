@@ -6,10 +6,10 @@ external: 'https://bchiang7.github.io/v3/'
 tech:
   - Gatsby
   - React
-  - Node.js
+  - Node
   - GraphQL
   - JavaScript
-  - SCSS
+  - SASS
 company: ''
 showInProjects: true
 ---

@@ -10,7 +10,7 @@ tech:
   - Typescript
   - Azure
   - MSSql
-  - Node.js
+  - Node
 ---
 
 A Mobile application using the Ionic 6 React Framework to display my NSCC Course Map API data deployed on Azure. For this, I created an Azure javascript function to connect to SQL Server via Node.js.
