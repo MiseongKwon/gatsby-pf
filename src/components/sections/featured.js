@@ -14,6 +14,10 @@ const StyledProjectsGrid = styled.ul`
     position: relative;
     z-index: 1;
   }
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+  }
 `;
 
 const StyledProject = styled.li`
@@ -234,10 +238,10 @@ const StyledProject = styled.li`
       }
     }
 
-    .cta {
-      ${({ theme }) => theme.mixins.smallButton};
-      margin: 5px;
-    }
+    // .cta {
+    //   ${({ theme }) => theme.mixins.smallButton};
+    //   margin: 5px;
+    // }
   }
 
   .project-image {
@@ -292,11 +296,13 @@ const StyledProject = styled.li`
       border-radius: var(--border-radius);
       mix-blend-mode: multiply;
       filter: grayscale(100%) contrast(1) brightness(90%);
+      max-height: 300px
 
       @media (max-width: 768px) {
         object-fit: cover;
-        width: auto;
-        height: 100%;
+        width: 100%;
+        max-height: 300px
+        height: auto;
         filter: grayscale(100%) contrast(1) brightness(50%);
       }
     }
@@ -322,7 +328,6 @@ const Featured = () => {
               tech
               github
               external
-              cta
             }
             html
           }
@@ -346,21 +351,21 @@ const Featured = () => {
   }, []);
 
   return (
-    <section id="projects">
-      <h2 ref={revealTitle}>Featured Project</h2>
+    <StyledProjectsGrid>
+      <section id="projects">
+        <h2 ref={revealTitle}>Featured Project</h2>
 
-      <StyledProjectsGrid>
         {featuredProjects &&
           featuredProjects.map(({ node }, i) => {
             const { frontmatter, html } = node;
-            const { external, title, tech, github, cover, cta } = frontmatter;
+            const { external, title, tech, github, cover } = frontmatter;
             const image = getImage(cover);
 
             return (
               <StyledProject key={i} ref={el => (revealProjects.current[i] = el)}>
                 <div className="project-content">
                   <div>
-                    <p className="project-overline">Featured</p>
+                    <p className="project-overline">Feature {i + 1}</p>
 
                     <h3 className="project-title">
                       <a href={external}>{title}</a>
@@ -380,17 +385,17 @@ const Featured = () => {
                     )}
 
                     <div className="project-links">
-                      {cta && (
+                      {/* {cta && (
                         <a href={cta} aria-label="Course Link" className="cta">
                           Learn More
                         </a>
-                      )}
+                      )} */}
                       {github && (
                         <a href={github} aria-label="GitHub Link">
                           <Icon name="GitHub" />
                         </a>
                       )}
-                      {external && !cta && (
+                      {external && (
                         <a href={external} aria-label="External Link" className="external">
                           <Icon name="External" />
                         </a>
@@ -407,8 +412,8 @@ const Featured = () => {
               </StyledProject>
             );
           })}
-      </StyledProjectsGrid>
-    </section>
+      </section>
+    </StyledProjectsGrid>
   );
 };
 

@@ -182,48 +182,6 @@ const StyledTabList = styled.div`
       margin-right: 15px;
     }
   }
-
-  // position: relative;
-  // z-index: 3;
-  // display: flex;
-  // overflow-y: visible;
-  // width: calc(70%);
-  // padding: 0;
-  // margin: 0;
-  // list-style: none;
-
-  // @media (max-width: 600px) {
-  //   display: flex;
-  //   overflow-y: visible;
-  //   width: calc(70%);
-  //   padding-left: 20px;
-  //   margin-left: -20px;
-  //   margin-bottom: 10px;
-  // }
-  // @media (max-width: 480px) {
-  //   width: calc(100% + 5px);
-  //   padding-left: 10px;
-  //   margin-left: -15px;
-  // }
-
-  // li {
-  //   &:first-of-type {
-  //     @media (max-width: 600px) {
-  //       margin-left: 50px;
-  //     }
-  //     @media (max-width: 480px) {
-  //       margin-left: 25px;
-  //     }
-  //   }
-  //   &:last-of-type {
-  //     @media (max-width: 600px) {
-  //       padding-right: 50px;
-  //     }
-  //     @media (max-width: 480px) {
-  //       padding-right: 25px;
-  //     }
-  //   }
-  // }
 `;
 
 const StyledTab = styled.li`

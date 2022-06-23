@@ -1,0 +1,14 @@
+---
+date: '2018-12-01'
+title: 'Devoted Health'
+github: ''
+external: 'https://www.devoted.com/'
+tech:
+  - Gatsby
+  - TypeScript
+  - Algolia
+company: ''
+showInProjects: true
+---
+
+A minimal, dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode), [Package Control](https://packagecontrol.io/packages/Halcyon%20Theme), [Atom Package Manager](https://atom.io/themes/halcyon-syntax), and [npm](https://www.npmjs.com/package/hyper-halcyon-theme).
