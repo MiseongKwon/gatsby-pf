@@ -1,5 +1,5 @@
 ---
-date: '2022-04-01'
+date: '2022-03-01'
 title: 'Capstone Project'
 github: 'https://github.com/MiseongKwon/Capstone'
 external: 'https://mavischenjewellery.com/'

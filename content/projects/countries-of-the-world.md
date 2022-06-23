@@ -11,4 +11,4 @@ showInProjects: true
 ---
 
 A final project for the first semester when I first learned Javascript at college.
-Fetched a JSON file, loaded corresponding information about the selected country, and added density unit conversion and population percentage functions.
+Fetched a JSON file, loaded corresponding information about the selected country.

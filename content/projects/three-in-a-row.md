@@ -10,4 +10,4 @@ company: 'NSCC'
 showInProjects: true
 ---
 
-Take a randomly generated 3-in-a-row JSON puzzle data and end the game. HTML grid is displayed through document.write() function, and all simulations are written in pure Javascript.
+Take a randomly generated 3-in-a-row JSON puzzle data and end the game.
