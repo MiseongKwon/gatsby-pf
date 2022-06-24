@@ -354,7 +354,7 @@ const Projects = () => {
   };
 
   return (
-    <StyledProjectsSection>
+    <StyledProjectsSection id="skills">
       <h2 ref={revealTitle}>Project Archive</h2>
       <Link className="inline-link archive-link" to="/archive" ref={revealArchiveLink}>
         View All Project
