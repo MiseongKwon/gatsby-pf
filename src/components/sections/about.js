@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
+import { StaticImage } from 'gatsby-plugin-image';
 import styled from 'styled-components';
 import { navDelay, loaderDelay } from '@utils';
 import { srConfig } from '@config';
 import sr from '@utils/sr';
 import { usePrefersReducedMotion } from '@hooks';
-// import { email } from '@config';
 
 const StyledAboutSection = styled.section`
   ${({ theme }) => theme.mixins.flexCenter};
@@ -18,6 +18,17 @@ const StyledAboutSection = styled.section`
     padding-bottom: 10vh;
   }
 
+  .inner {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-gap: 50px;
+
+    @media (max-width: 768px) {
+      display: block;
+    }
+  }
+`;
+const StyledText = styled.div`
   h1 {
     margin: 0 0 30px 4px;
     color: var(--purple);
@@ -40,10 +51,39 @@ const StyledAboutSection = styled.section`
     margin: 20px 0 0;
     max-width: 540px;
   }
+`;
 
-  .email-link {
-    ${({ theme }) => theme.mixins.bigButton};
-    margin-top: 50px;
+const StyledPic = styled.div`
+  position: relative;
+  margin: 100px 0px 0px 0px;
+  max-width: 450px;
+
+  @media (max-width: 768px) {
+    margin: 100px 0px 0px 0px;
+    width: 70%;
+  }
+
+  .wrapper {
+    ${({ theme }) => theme.mixins.boxShadow};
+    display: block;
+    position: relative;
+    width: 100%;
+    border-radius: var(--border-radius);
+    background-color: var(--purple);
+
+    .img {
+      position: relative;
+      border-radius: var(--border-radius);
+      // mix-blend-mode: multiply;
+      // filter: grayscale(100%) contrast(1);
+      transition: var(--transition);
+    }
+    &:after {
+      border: 2px solid var(--purple);
+      top: 15px;
+      left: 15px;
+      z-index: -1;
+    }
   }
 `;
 
@@ -66,30 +106,46 @@ const About = () => {
   const two = <h2 className="big-heading">I'm Miseong,</h2>;
   const three = <h3>I develop and improve the full stack environment of web or software.</h3>;
   const four = (
-    <>
-      <p>
-        I really feel a sense of accomplishment and pleasure whenever I see a result that works well
-        and gives users joy. I enjoy constantly
-        <a href="/learning-log" rel="noreferrer">
-          &nbsp; developing myself
-        </a>
-        &nbsp;and my surroundings through learning and problem solving.
-        <a href="/#testimonial" rel="noreferrer">
-          People I've worked with say &nbsp;
-        </a>
-        like this about me.
-      </p>
-    </>
+    <div className="inner">
+      <StyledText>
+        <p>
+          My IT journey started when I majored in multimedia at university. In the process of
+          finding myself intact again, I recently studied IT web programmin at colledge, tried to
+          absorb everything, and this year I graduated with honors. <br />
+          The &nbsp;
+          <a href="/#testimonial" rel="noreferrer">
+            skills{' '}
+          </a>{' '}
+          I have experienced can be found here, and{' '}
+          <a href="/#testimonial" rel="noreferrer">
+            {' '}
+            people I've worked with say{' '}
+          </a>
+          &nbsp;like this about me.
+        </p>
+        <p>
+          I really feel a sense of accomplishment and pleasure whenever I see a result that works
+          well and gives users joy. I enjoy constantly
+          <a href="/learning-log" rel="noreferrer">
+            &nbsp; developing myself
+          </a>
+          &nbsp;and my surroundings through learning and problem solving.
+        </p>
+      </StyledText>
+      <StyledPic>
+        <div className="wrapper">
+          <StaticImage
+            className="img"
+            src="../../images/headshot.png"
+            width={500}
+            quality={95}
+            formats={['AUTO', 'WEBP', 'AVIF']}
+            alt="Headshot"
+          />
+        </div>
+      </StyledPic>
+    </div>
   );
-  // const five = (
-  //   <a
-  //     className="email-link"
-  //     href="https://www.newline.co/courses/build-a-spotify-connected-app"
-  //     target="_blank"
-  //     rel="noreferrer">
-  //     Check out my course!
-  //   </a>
-  // );
 
   const items = [one, two, three, four];
 
