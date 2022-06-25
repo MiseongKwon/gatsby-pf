@@ -1,9 +1,11 @@
+<br>
 <div align="center">
   <img alt="Logo" src="https://github.com/MiseongKwon/gatsby-pf/blob/main/src/images/logo-readme.png" width="50" />
 </div>
 <h1 align="center">
   miseongkwon.com - v2
 </h1>
+<br>
 <p align="center">
   The second iteration of <a href="https://miseongkwon.com" target="_blank">miseongkwon.com</a> built with <a href="https://www.gatsbyjs.org/" target="_blank">Gatsby</a>, <a href="https://github.com/bchiang7/v4" target="_blank">opensource</a> and  hosted with <a href="https://www.netlify.com/" target="_blank">Netlify</a>
 </p>
@@ -11,11 +13,9 @@
   Previous iterations:
   <a href="https://github.com/MiseongKwon/portfolio" target="_blank">v1</a>
 </p>
-
-About implementation, please refer to the
-
-> [Gatsby docs](https://www.gatsbyjs.org/docs/).
-
+<br>
+> About implementation, please refer to the [Gatsby docs](https://www.gatsbyjs.org/docs/).
+<br>
 ## 🛠 Installation & Set Up
 
 1. Install the Gatsby CLI
