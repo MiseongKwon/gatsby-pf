@@ -16,7 +16,7 @@
 
 > About implementation, please refer to the [Gatsby docs](https://www.gatsbyjs.org/docs/).
 
-<br><br>
+<br>
 
 ## 🛠 Installation & Set Up
 
