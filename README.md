@@ -1,5 +1,5 @@
 <div align="center">
-```sh
+```
   <img alt="Logo" src="https://github.com/MiseongKwon/gatsby-pf/blob/main/src/images/logo-readme.png" width="50" />
 </div>
 <h1 align="center">
@@ -12,9 +12,11 @@
   Previous iterations:
   <a href="https://github.com/MiseongKwon/portfolio" target="_blank">v1</a>
 </p>
-```sh
-About implementation, please refer to the [Gatsby docs](https://www.gatsbyjs.org/docs/).
 ```
+About implementation, please refer to the 
+> [Gatsby docs](https://www.gatsbyjs.org/docs/).
+```
+
 ## 🛠 Installation & Set Up
 
 1. Install the Gatsby CLI
