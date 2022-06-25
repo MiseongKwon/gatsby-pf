@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Miseong Kwon',
     description: `Miseong's first gatsby site`,
-    siteUrl: 'https://brittanychiang.com', // No trailing slash allowed!
+    siteUrl: 'https://miseongkwon.com', // No trailing slash allowed!
     image: '/site.png', // Path to your image you placed in the 'static' folder
   },
   plugins: [
