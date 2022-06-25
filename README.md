@@ -7,7 +7,7 @@
 </h1>
 <br>
 <p align="center">
-  The second iteration of <a href="https://miseongkwon.com" target="_blank">miseongkwon.com</a> built with <a href="https://www.gatsbyjs.org/" target="_blank">Gatsby</a>, <a href="https://github.com/bchiang7/v4" target="_blank">opensource</a> and  hosted with <a href="https://www.netlify.com/" target="_blank">Netlify</a>.
+  The second iteration of <a href="https://miseongkwon.com" target="_blank">miseongkwon.com</a> built with <a href="https://www.gatsbyjs.org/" target="_blank">Gatsby</a>, <a href="https://github.com/bchiang7/v4" target="_blank">opensource</a>, and  hosted with <a href="https://www.netlify.com/" target="_blank">Netlify</a>.
 </p>
 <p align="center">
   Previous iterations:
@@ -18,6 +18,8 @@
 > <br>
 
 ## 🛠 Installation & Set Up
+
+<br>
 
 1. Install the Gatsby CLI
 
