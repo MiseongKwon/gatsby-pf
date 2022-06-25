@@ -25,8 +25,8 @@ const variables = css`
     --fz-xs: 13px;
     --fz-sm: 13px;
     --fz-md: 15px;
-    --fz-lg: 18px;
-    --fz-xl: 20px;
+    --fz-lg: 17px;
+    --fz-xl: 18px;
     --fz-xxl: 22px;
     --fz-heading: 32px;
 

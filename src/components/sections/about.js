@@ -143,9 +143,9 @@ const About = () => {
         </p>
         <p>
           I really feel a sense of accomplishment and pleasure whenever I see a result that works
-          well and gives users joy. I enjoy constantly
+          well and gives users joy. I enjoy constantly &nbsp;
           <a href="/learning-log" rel="noreferrer">
-            &nbsp; developing myself
+            developing myself
           </a>
           &nbsp;and my surroundings through learning and problem solving.
         </p>

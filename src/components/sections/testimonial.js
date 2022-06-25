@@ -168,7 +168,9 @@ const Testimonial = () => {
               <StyledTestimonial key={i} ref={el => (revealTestimonials.current[i] = el)}>
                 <div className="testimonial-content">
                   <div className="testimonial-image">
-                    <GatsbyImage image={image} alt={name} className="img" />
+                    <a href="/testimonial_Paul.pdf" target="_blank" rel="noreferrer">
+                      <GatsbyImage image={image} alt={name} className="img" />
+                    </a>
                   </div>
 
                   <div>
@@ -176,10 +178,12 @@ const Testimonial = () => {
                       className="testimonial-description"
                       dangerouslySetInnerHTML={{ __html: html }}
                     />
-                    <span className="testimonial-name">- {name} </span>
-                    <span className="testimonial-company">
-                      / {company} / {position}
-                    </span>
+                    <a href="/testimonial_Paul.pdf" target="_blank" rel="noreferrer">
+                      <span className="testimonial-name">- {name} </span>
+                      <span className="testimonial-company">
+                        / {company} / {position}
+                      </span>
+                    </a>
                   </div>
                 </div>
               </StyledTestimonial>
