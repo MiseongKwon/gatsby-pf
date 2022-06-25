@@ -15,11 +15,9 @@
 </p><br>
 
 > About implementation, please refer to the [Gatsby docs](https://www.gatsbyjs.org/docs/).
-> <br>
+> <br><br>
 
 ## 🛠 Installation & Set Up
-
-<br>
 
 1. Install the Gatsby CLI
 
