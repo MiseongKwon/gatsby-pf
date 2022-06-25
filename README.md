@@ -7,15 +7,16 @@
 </h1>
 <br>
 <p align="center">
-  The second iteration of <a href="https://miseongkwon.com" target="_blank">miseongkwon.com</a> built with <a href="https://www.gatsbyjs.org/" target="_blank">Gatsby</a>, <a href="https://github.com/bchiang7/v4" target="_blank">opensource</a> and  hosted with <a href="https://www.netlify.com/" target="_blank">Netlify</a>
+  The second iteration of <a href="https://miseongkwon.com" target="_blank">miseongkwon.com</a> built with <a href="https://www.gatsbyjs.org/" target="_blank">Gatsby</a>, <a href="https://github.com/bchiang7/v4" target="_blank">opensource</a> and  hosted with <a href="https://www.netlify.com/" target="_blank">Netlify</a>.
 </p>
 <p align="center">
   Previous iterations:
   <a href="https://github.com/MiseongKwon/portfolio" target="_blank">v1</a>
-</p>
-<br>
+</p><br>
+
 > About implementation, please refer to the [Gatsby docs](https://www.gatsbyjs.org/docs/).
-<br>
+> <br>
+
 ## 🛠 Installation & Set Up
 
 1. Install the Gatsby CLI
