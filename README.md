@@ -1,5 +1,4 @@
 <div align="center">
-```
   <img alt="Logo" src="https://github.com/MiseongKwon/gatsby-pf/blob/main/src/images/logo-readme.png" width="50" />
 </div>
 <h1 align="center">
@@ -12,10 +11,10 @@
   Previous iterations:
   <a href="https://github.com/MiseongKwon/portfolio" target="_blank">v1</a>
 </p>
-```
-About implementation, please refer to the 
+
+About implementation, please refer to the
+
 > [Gatsby docs](https://www.gatsbyjs.org/docs/).
-```
 
 ## 🛠 Installation & Set Up
 
