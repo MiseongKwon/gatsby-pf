@@ -69,19 +69,37 @@ const StyledPic = styled.div`
     position: relative;
     width: 100%;
     border-radius: var(--border-radius);
-    background-color: var(--purple);
+    // background-color: var(--purple);
 
     .img {
       position: relative;
       border-radius: var(--border-radius);
       // mix-blend-mode: multiply;
-      // filter: grayscale(100%) contrast(1);
+      // filter: grayscale(20%) contrast(1);
       transition: var(--transition);
     }
+    &:before,
+    &:after {
+      content: '';
+      display: block;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: var(--border-radius);
+      transition: var(--transition);
+    }
+
+    &:before {
+      top: 0;
+      left: 0;
+      background-color: var(--navy);
+      // mix-blend-mode: screen;
+    }
+
     &:after {
       border: 2px solid var(--purple);
-      top: 15px;
-      left: 15px;
+      top: 25px;
+      left: 25px;
       z-index: -1;
     }
   }
@@ -113,7 +131,7 @@ const About = () => {
           finding myself intact again, I recently studied IT web programmin at colledge, tried to
           absorb everything, and this year I graduated with honors. <br />
           The &nbsp;
-          <a href="/#testimonial" rel="noreferrer">
+          <a href="/#skills" rel="noreferrer">
             skills{' '}
           </a>{' '}
           I have experienced can be found here, and{' '}

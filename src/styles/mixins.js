@@ -82,7 +82,7 @@ const mixins = {
       width: 0;
       height: 1px;
       position: relative;
-      bottom: 0.37em;
+      bottom: 0.17em;
       background-color: var(--purple);
       transition: var(--transition);
       opacity: 0.5;
