@@ -75,7 +75,7 @@ const StyledPic = styled.div`
       position: relative;
       border-radius: var(--border-radius);
       // mix-blend-mode: multiply;
-      // filter: grayscale(20%) contrast(1);
+      // filter: grayscale(20%);
       transition: var(--transition);
     }
     &:before,
@@ -97,7 +97,7 @@ const StyledPic = styled.div`
     }
 
     &:after {
-      border: 2px solid var(--purple);
+      border: 2px solid var(--dark-purple);
       top: 25px;
       left: 25px;
       z-index: -1;

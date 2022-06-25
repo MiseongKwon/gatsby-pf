@@ -13,6 +13,7 @@ const variables = css`
     --lightest-slate: #ccd6f6;
     --white: #e6f1ff;
     --purple: #cb63ff;
+    --dark-purple: #a950f0;
     --purple-tint: rgba(227, 99, 255, 0.1);
     --pink: #f57dff;
     --blue: #57cbff;
