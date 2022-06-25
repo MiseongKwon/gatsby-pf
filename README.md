@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="Logo" src="https://github.com/MiseongKwon/gatsby-pf/blob/main/src/images/logo-readme.png" width="100" />
+  <img alt="Logo" src="https://github.com/MiseongKwon/gatsby-pf/blob/main/src/images/logo-readme.png" width="60" />
 </div>
 <h1 align="center">
   miseongkwon.com - v2
