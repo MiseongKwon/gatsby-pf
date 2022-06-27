@@ -91,7 +91,7 @@ const StyledTableContainer = styled.div`
         line-height: 1.25;
       }
 
-      &.company {
+      &.source {
         font-size: var(--fz-lg);
         white-space: nowrap;
       }
@@ -130,10 +130,10 @@ const StyledTableContainer = styled.div`
 `;
 
 const LearninglogPage = ({ location, data }) => {
-  const projects = data.allMarkdownRemark.edges;
+  const learning = data.allMarkdownRemark.edges;
   const revealTitle = useRef(null);
   const revealTable = useRef(null);
-  const revealProjects = useRef([]);
+  const revealLearning = useRef([]);
   const prefersReducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
@@ -143,7 +143,7 @@ const LearninglogPage = ({ location, data }) => {
 
     sr.reveal(revealTitle.current, srConfig());
     sr.reveal(revealTable.current, srConfig(200, 0));
-    revealProjects.current.forEach((ref, i) => sr.reveal(ref, srConfig(i * 10)));
+    revealLearning.current.forEach((ref, i) => sr.reveal(ref, srConfig(i * 10)));
   }, []);
 
   return (
@@ -153,7 +153,7 @@ const LearninglogPage = ({ location, data }) => {
       <main>
         <header ref={revealTitle}>
           <h1 className="big-heading">Learning Log</h1>
-          <p className="subtitle">A big list of things I’ve worked on</p>
+          <p className="subtitle">A big list of things I’ve learned</p>
         </header>
 
         <StyledTableContainer ref={revealTable}>
@@ -162,23 +162,29 @@ const LearninglogPage = ({ location, data }) => {
               <tr>
                 <th>Year</th>
                 <th>Title</th>
-                <th className="hide-on-mobile">Made at</th>
-                <th className="hide-on-mobile">Built with</th>
+                <th className="hide-on-mobile">From</th>
+                <th className="hide-on-mobile">Tech</th>
                 <th>Link</th>
               </tr>
             </thead>
             <tbody>
-              {projects.length > 0 &&
-                projects.map(({ node }, i) => {
-                  const { date, github, external, title, tech, company } = node.frontmatter;
+              {learning.length > 0 &&
+                learning.map(({ node }, i) => {
+                  const { date, github, external, title, tech, source, sLink } = node.frontmatter;
                   return (
-                    <tr key={i} ref={el => (revealProjects.current[i] = el)}>
+                    <tr key={i} ref={el => (revealLearning.current[i] = el)}>
                       <td className="overline year">{`${new Date(date).getFullYear()}`}</td>
 
                       <td className="title">{title}</td>
 
-                      <td className="company hide-on-mobile">
-                        {company ? <span>{company}</span> : <span>—</span>}
+                      <td className="source hide-on-mobile">
+                        {sLink ? (
+                          <a href={sLink} aria-label="Source Link">
+                            {source}
+                          </a>
+                        ) : (
+                          <span>—</span>
+                        )}
                       </td>
 
                       <td className="tech hide-on-mobile">
@@ -226,7 +232,7 @@ export default LearninglogPage;
 export const pageQuery = graphql`
   {
     allMarkdownRemark(
-      filter: { fileAbsolutePath: { regex: "/projects/" } }
+      filter: { fileAbsolutePath: { regex: "/learning/" } }
       sort: { fields: [frontmatter___date], order: DESC }
     ) {
       edges {
@@ -237,7 +243,8 @@ export const pageQuery = graphql`
             tech
             github
             external
-            company
+            source
+            sLink
           }
           html
         }

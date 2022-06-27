@@ -3,7 +3,7 @@ const config = require('./src/config');
 module.exports = {
   siteMetadata: {
     title: 'Miseong Kwon',
-    description: `Miseong's first gatsby site`,
+    description: `Miseong Kwon's Portfolio`,
     siteUrl: 'https://miseongkwon.com', // No trailing slash allowed!
     image: '/site.png', // Path to your image you placed in the 'static' folder
   },
@@ -54,6 +54,13 @@ module.exports = {
       options: {
         name: `projects`,
         path: `${__dirname}/content/projects`,
+      },
+    },
+    {
+      resolve: `gatsby-source-filesystem`,
+      options: {
+        name: `learning`,
+        path: `${__dirname}/content/learning`,
       },
     },
     {
