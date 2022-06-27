@@ -8,6 +8,8 @@ tech:
   - PHP
   - Bootstrap
   - HTML/CSS
+company: 'NSCC'
+showInProjects: true
 ---
 
 A WordPress theme developed for a fictitious News website.
