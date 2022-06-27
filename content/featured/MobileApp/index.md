@@ -9,7 +9,7 @@ tech:
   - React
   - Typescript
   - Azure
-  - MSSql
+  - MSSQL
   - Node
 ---
 

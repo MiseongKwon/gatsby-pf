@@ -10,6 +10,7 @@ tech:
   - GraphQL
   - JavaScript
   - SASS
+  - Webpack
 company: ''
 showInProjects: true
 ---

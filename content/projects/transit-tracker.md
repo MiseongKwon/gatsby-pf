@@ -5,6 +5,7 @@ github: 'https://github.com/MiseongKwon/TransitTracker'
 external: 'https://miseongkwon.github.io/TransitTracker/'
 tech:
   - Javascript Libraries
+  - Leaflet
   - Node
   - HTML/CSS
 company: 'NSCC'

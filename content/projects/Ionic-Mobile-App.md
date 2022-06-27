@@ -8,7 +8,7 @@ tech:
   - React
   - Typescript
   - Azure
-  - MSSql
+  - MSSQL
   - Node
 company: 'NSCC'
 showInProjects: true
