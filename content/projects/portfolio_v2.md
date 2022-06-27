@@ -1,8 +1,8 @@
 ---
 date: '2022-06-22'
 title: 'Portfolio Site V2'
-github: 'https://github.com/bchiang7/bchiang7.github.io'
-external: 'https://bchiang7.github.io/v3/'
+github: 'https://github.com/MiseongKwon/gatsby-pf'
+external: 'https://miseongkwon.com/'
 tech:
   - Gatsby
   - React
