@@ -10,6 +10,7 @@ tech:
   - Bootstrap
   - HTML/CSS
   - Git
+  - Docker
 company: 'NSCC'
 showInProjects: true
 ---

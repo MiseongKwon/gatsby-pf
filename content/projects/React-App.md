@@ -10,6 +10,7 @@ tech:
   - MongoDB
   - Heroku
   - HTML/CSS
+  - Docker
   - Bootstrap
 company: 'NSCC'
 showInProjects: true

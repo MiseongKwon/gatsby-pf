@@ -8,6 +8,7 @@ tech:
   - MySQL
   - Javascript
   - Bootstrap
+  - Docker
   - AWS
   - Heroku
 company: 'NSCC'
