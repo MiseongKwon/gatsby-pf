@@ -8,7 +8,7 @@ tech:
   - React
   - Node
   - GraphQL
-  - JavaScript
+  - Javascript
   - SASS
   - Webpack
   -
