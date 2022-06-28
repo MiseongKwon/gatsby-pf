@@ -297,7 +297,8 @@ const Projects = () => {
           acc.push(item);
         }
       });
-
+      // sort array in alphabetical order
+      acc.sort((a, b) => a.localeCompare(b));
       return acc;
     },
     ['All'],
