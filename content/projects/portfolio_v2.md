@@ -15,5 +15,5 @@ company: ''
 showInProjects: true
 ---
 
-My second portfolio site built with headless cms Gatsby and hosted on GitHub Pages.
+My second portfolio site built with headless cms Gatsby and hosted on Netlify.
 learned and used Gatsby and GraphQL through open-source and tutorial. With this opportunity, I became more firmly acquainted with react and node.js.

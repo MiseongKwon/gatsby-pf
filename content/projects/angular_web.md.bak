@@ -1,0 +1,13 @@
+---
+date: '2022-03-02'
+title: 'Angular Web App'
+github: 'https://github.com/MiseongKwon/gatsby-pf'
+external: 'https://miseongkwon.com/'
+tech:
+  - Angular
+company: ''
+showInProjects: true
+---
+
+My second portfolio site built with headless cms Gatsby and hosted on GitHub Pages.
+learned and used Gatsby and GraphQL through open-source and tutorial. With this opportunity, I became more firmly acquainted with react and node.js.
