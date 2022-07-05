@@ -1,15 +1,15 @@
 ---
-date: '2022-03-01'
-title: 'Angular Essential Training'
-github: 'https://github.com/MiseongKwon/angular-essential-training'
-external: 'https://www.linkedin.com/learning/angular-essential-training-2?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B4naD70BWSpuFsu5hLdLAaQ%3D%3D'
+date: '2022-03-02'
+title: 'Angular Web App'
+github: 'https://github.com/MiseongKwon/first-angular'
+external: 'https://melodic-lamington-391f46.netlify.app/'
 tech:
   - Angular
   - Node
   - Git
   - HTML/CSS
 source: 'LinkedIn Learning'
-sLink: 'https://www.linkedin.com/learning/angular-essential-training-2/why-use-angular?autoAdvance=true&autoSkip=false&autoplay=true&resume=true&u=2149225'
+sLink: 'https://www.linkedin.com/learning/angular-essential-training-2?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B4naD70BWSpuFsu5hLdLAaQ%3D%3D'
 showInProjects: true
 ---
 
