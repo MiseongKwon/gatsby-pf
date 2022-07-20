@@ -130,7 +130,7 @@ const About = () => {
           My IT journey started when I majored in multimedia at university. In the process of
           finding myself intact again, I recently studied IT web programming at college and tried to
           absorb everything, so this year I graduated with honours. <br />
-          The &nbsp;
+          The
           <a href="/#skills" rel="noreferrer">
             skills{' '}
           </a>{' '}
