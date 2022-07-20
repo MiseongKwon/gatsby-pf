@@ -128,8 +128,8 @@ const About = () => {
       <StyledText>
         <p>
           My IT journey started when I majored in multimedia at university. In the process of
-          finding myself intact again, I recently studied IT web programmin at colledge, tried to
-          absorb everything, and this year I graduated with honors. <br />
+          finding myself intact again, I recently studied IT web programming at college and tried to
+          absorb everything, so this year I graduated with honours. <br />
           The &nbsp;
           <a href="/#skills" rel="noreferrer">
             skills{' '}
