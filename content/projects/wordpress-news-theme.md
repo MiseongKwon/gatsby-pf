@@ -2,7 +2,7 @@
 date: '2021-04-01'
 title: 'WordPress News Site Theme'
 github: 'https://github.com/MiseongKwon/WEBD3027-myfirsttheme'
-external: 'http://192.168.1.7/wordpress/'
+external: 'http://blink2.synology.me/wordpress/'
 tech:
   - WordPress
   - PHP
