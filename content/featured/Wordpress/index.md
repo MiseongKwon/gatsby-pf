@@ -3,7 +3,7 @@ date: '3'
 title: 'WordPress News Site Theme'
 cover: './wordpress_news.png'
 github: 'https://github.com/MiseongKwon/WEBD3027-myfirsttheme'
-external: 'http://192.168.1.7/wordpress/'
+external: 'http://blink2.synology.me/wordpress/'
 tech:
   - WordPress
   - PHP
