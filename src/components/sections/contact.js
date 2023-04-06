@@ -60,8 +60,8 @@ const Contact = () => {
       <h2 className="title">Grow Together</h2>
 
       <p>
-        I’m currently looking for new opportunities. I'm always open to discussing a project.
-        Whether you have any questions or feedback, I’ll try my best to answer them!
+        I am currently working as a fullstack developer. But, I'm always open to discussing a
+        project. Whether you have any questions or feedback, I’ll try my best to answer them!
       </p>
 
       <a className="email-link" href={`mailto:${email}`}>
