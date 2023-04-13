@@ -1,6 +1,6 @@
 ---
 date: '2022-03-01'
-title: 'Capstone Project'
+title: 'Jewelry Designer’s Website'
 github: 'https://github.com/MiseongKwon/Capstone'
 external: 'https://mavischenjewellery.com/'
 tech:

@@ -1,5 +1,5 @@
 ---
-date: '2'
+date: '3'
 title: 'Social Media Feed Web App'
 cover: './smfeed-laravel.png'
 github: 'https://github.com/NSCC-Fall2021-INET2005-700/finalassignment-MiseongKwon'

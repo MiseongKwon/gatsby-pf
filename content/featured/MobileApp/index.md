@@ -1,5 +1,5 @@
 ---
-date: '1'
+date: '2'
 title: 'Ionic Mobile App'
 cover: './mobileapp.png'
 github: 'https://github.com/NSCC-Winter2022-WEBD3000/nscccoursemap-client-MiseongKwon'
